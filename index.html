@@ -926,7 +926,7 @@
           <div class="start-badge"><i class="fas fa-brain"></i> MEMORY GAME</div>
           <h1 class="start-title">漢字メモリー</h1>
           <p class="start-subtitle">Kanji JFT Basic dengan Mr.DJ</p>
-          <p class="start-desc">Pasangkan Kanji dengan Cara bacanya. Ada 22 level Memory Kanji. Hitung mundur, Jika jawaban BENAR, mendapat tambahan waktu +5 detik.</p>
+          <p class="start-desc">Pasangkan Kanji dengan Cara bacanya. Ada 24 level Memory Kanji. Hitung mundur, Jika jawaban BENAR, mendapat tambahan waktu +3 detik.</p>
           <div class="start-instructions">
             <div class="instruction-item"><i class="fas fa-hand-pointer"></i><span>Klik kartunya.</span></div>
             <div class="instruction-item"><i class="fas fa-link"></i><span>Lihat Cara bacanya.</span></div>
@@ -1279,7 +1279,7 @@
             showFloatText(cont1, 'マッチ', 'var(--success)');
             state.flippedIndices = [];
             state.isLocked = false;
-            state.timer += 5;
+            state.timer += 3;
 
             if (state.matchedCount === 10) {
               setTimeout(() => endLevel(), 500);
